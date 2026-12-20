@@ -1,0 +1,7 @@
+# Python lint + format for the backend (CLAUDE.md code rule 10). Run: ruff check . && ruff format .
+line-length = 120
+target-version = "py312"
+
+[lint]
+# E/W pycodestyle, F pyflakes, I import order, B bugbear, UP modern syntax, SIM simplify, RUF ruff-specific.
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF"]
