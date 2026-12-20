@@ -70,7 +70,7 @@ Live test on 21 December 2026, on a local server with the real Groq API.
 | Time to a full kit | **3.0 s** median (1.7 to 3.7 s) |
 | Titles over 70 characters | **0 of 64** |
 | 5 gibberish inputs, such as "asdfsadf" | **5 of 5** caught, each with 3 ideas |
-| Backend tests | 36 of 36 pass (Groq is mocked) |
+| Backend tests | 37 of 37 pass (Groq is mocked) |
 | Screen sizes | Checked from 360 to 1920 px |
 
 ## How it works

@@ -440,3 +440,10 @@ def test_prompt_asks_the_model_to_judge_the_topic(client: TestClient, monkeypatc
 
     assert '"topic_is_clear"' in fake.last_user_prompt
     assert '"topic_suggestions"' in fake.last_user_prompt
+
+
+def test_allowed_origins_ignore_spaces_and_trailing_slashes() -> None:
+    assert main.parse_allowed_origins(" https://slate.app/ , http://localhost:5173,") == [
+        "https://slate.app",
+        "http://localhost:5173",
+    ]

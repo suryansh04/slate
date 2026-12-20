@@ -62,11 +62,14 @@ async def catch_unexpected_errors(request: Request, call_next: Callable[[Request
         return error_response(500, "internal_error", "Something went wrong. Try again.")
 
 
+def parse_allowed_origins(value: str) -> list[str]:
+    """Browsers send the origin without a trailing slash, so "https://x.app/" from a copied URL must still match."""
+    return [origin.strip().rstrip("/") for origin in value.split(",") if origin.strip()]
+
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        origin.strip() for origin in os.getenv("ALLOWED_ORIGINS", DEFAULT_ALLOWED_ORIGINS).split(",") if origin.strip()
-    ],
+    allow_origins=parse_allowed_origins(os.getenv("ALLOWED_ORIGINS", DEFAULT_ALLOWED_ORIGINS)),
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
     # The browser hides these headers from the frontend unless they are exposed.
