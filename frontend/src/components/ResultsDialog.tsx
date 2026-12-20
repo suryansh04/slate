@@ -216,7 +216,7 @@ export function ResultsDialog({
                   />
                   <header className="flex items-start gap-4 px-5 pt-4 sm:px-7 sm:pt-6">
                     <div className="min-w-0 flex-1">
-                      <p className="mb-2 flex items-center gap-2 mono-label text-ink/40">
+                      <p className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 mono-label text-ink/40 *:whitespace-nowrap">
                         <span>Release kit</span>
                         <span aria-hidden="true">·</span>
                         <span>{optionLabel(KIND_OPTIONS, request.kind)}</span>
