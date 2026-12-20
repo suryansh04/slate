@@ -166,8 +166,3 @@ frontend/
   src/          page, components, hooks, scroll engine
 .github/assets/ README images
 ```
-
-## Credits
-
-- UI patterns: [Watermelon UI](https://ui.watermelon.sh) (MIT). Scroll patterns: [Scrolltide AI Studio skill](https://github.com/scrolltide/ai-studio-skill) (MIT).
-- Icons: [Phosphor Icons](https://phosphoricons.com) (MIT). Fonts: Geist and Instrument Serif (OFL). Diagram font: Virgil from [Excalidraw](https://excalidraw.com) (MIT).
