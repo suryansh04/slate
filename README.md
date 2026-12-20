@@ -10,7 +10,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009485?style=flat-square&logo=fastapi&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-gpt--oss--120b-f55036?style=flat-square)
 
-**[How to use](#how-to-use)** · **[Results](#results)** · **[How it works](#how-it-works)** · **[Run locally](#run-locally)** · **[Limits](#limits)**
+**[Live app](https://slate-one-tau.vercel.app)** · **[How to use](#how-to-use)** · **[Results](#results)** · **[How it works](#how-it-works)** · **[Run locally](#run-locally)** · **[Limits](#limits)**
 
 </div>
 
@@ -104,8 +104,8 @@ Live test on 21 December 2026, on a local server with the real Groq API.
 **1. Get the code.**
 
 ```bash
-git clone <this-repo-url>
-cd Slate
+git clone https://github.com/suryansh04/slate
+cd slate
 ```
 
 **2. Start the backend.** These commands are for Windows. On Mac or Linux, use `source .venv/bin/activate` and `cp`.
